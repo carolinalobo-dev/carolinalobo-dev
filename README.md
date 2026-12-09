@@ -44,6 +44,6 @@ Desarrolladora de software en Buenos Aires, Argentina. Me recibo de Técnica en 
 
 ## Contacto
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=netlify&logoColor=white)](https://portafoliocarolinalobo200714.netlify.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=netlify&logoColor=white)](https://carolinalobo-dev.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carolina-lobo-469705297)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:lobocarolina99@gmail.com)
